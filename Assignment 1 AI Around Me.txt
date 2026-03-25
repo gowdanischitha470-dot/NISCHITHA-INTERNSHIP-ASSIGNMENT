@@ -1,0 +1,36 @@
+Assignment 1
+Assignment (09/02/2026)
+Assignment Name :AI Around Me
+Description : List 10 real-life AI applications you use daily and explain how ML might work behind each in 1–2 lines.
+
+AI Around Me – Real-Life Applications
+
+1. Google Maps
+   Uses ML to analyze traffic data and predict fastest routes based on patterns.
+
+2. Instagram Feed
+   ML recommends posts based on your likes, shares, and interaction history.
+
+3. YouTube Recommendations
+   Uses ML algorithms to suggest videos based on watch time and preferences.
+
+4. Spotify
+   ML suggests songs by analyzing your listening behavior and similar users.
+
+5. Amazon
+   Recommends products using ML based on your searches and purchase history.
+
+6. Google Assistant
+   Uses NLP and ML to understand voice commands and respond accurately.
+
+7. Gmail Spam Filter
+   ML detects spam emails by learning patterns from previous emails.
+
+8. Face Unlock 
+   Uses ML-based facial recognition to identify and authenticate users.
+
+9. Keyboard Autocorrect & Suggestions
+   ML predicts next words based on typing patterns and language models.
+
+10. Netflix
+    Uses ML to recommend shows based on viewing history and preferences.

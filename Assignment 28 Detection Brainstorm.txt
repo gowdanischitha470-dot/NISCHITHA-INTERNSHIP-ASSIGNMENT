@@ -1,0 +1,30 @@
+Assignment 28 Detection Brainstorm (Face/Object Detection)
+
+ 5 Real-Life Uses
+
+1. Face Unlock in Smartphones → Unlock device using face
+2. Security Surveillance → Detect suspicious people in public places
+3. Attendance System → Mark attendance using face recognition
+4. Self-driving Cars → Detect pedestrians, vehicles, signals
+5. Shopping Stores → Track customer movement and behavior
+
+Designed Solution: 
+Smart Attendance System
+
+Problem:
+Manual attendance is time-consuming and error-prone
+
+Solution:
+Use face detection to automatically mark attendance
+
+Working:
+
+Camera captures student faces
+System detects and matches with database
+Marks attendance automatically
+
+Input:
+Face images/video
+
+Output:
+Attendance record (Present/Absent)

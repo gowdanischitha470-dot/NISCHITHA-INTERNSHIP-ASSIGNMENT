@@ -1,0 +1,22 @@
+Assignment 22 Semantic Meaning (Word Similarity)
+
+5 Word Pairs with Explanation
+
+1. Happy – Joyful
+   Both words express positive emotions → high similarity
+
+2. Car – Vehicle
+   A car is a type of vehicle → strong relationship
+
+3. Teacher – Student
+   Opposite roles but related in education → contextual similarity
+
+4. Hot – Cold
+   Opposites but still related → semantic connection
+
+5. Dog – Cat
+   Different animals but both are pets → category similarity
+
+
+Semantic similarity means how closely words are related in meaning, even if they are not exactly the same.
+

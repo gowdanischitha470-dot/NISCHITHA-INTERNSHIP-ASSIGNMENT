@@ -1,0 +1,40 @@
+Assignment 20 Word Importance Explorer
+
+PROGRAM
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+def main():
+ 
+    docs = [
+        "I love machine learning",
+        "Machine learning is powerful",
+        "AI and machine learning are future",
+        "I love AI",
+        "AI is transforming the world"
+    ]
+    vectorizer = TfidfVectorizer()
+    X = vectorizer.fit_transform(docs)
+
+    feature_names = vectorizer.get_feature_names_out()
+
+    for i, doc in enumerate(X.toarray()):
+        print(f"\nDocument {i+1} Top Words:")
+        top_indices = doc.argsort()[-3:][::-1]
+        for idx in top_indices:
+            print(feature_names[idx])
+
+if __name__ == "__main__":
+    main()
+
+OUTPUT
+
+Document 1 Top Words:
+love
+machine
+learning
+
+Document 2 Top Words:
+machine
+learning
+powerful

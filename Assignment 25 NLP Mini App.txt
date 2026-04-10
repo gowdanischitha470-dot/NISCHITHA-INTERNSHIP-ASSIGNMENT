@@ -1,0 +1,41 @@
+Assignment 25 NLP Mini App (Keyword Extractor)
+
+PROGRAM
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+def main():
+    text = [
+        "Machine learning is a powerful technology",
+        "AI and machine learning are transforming industries"
+    ]
+
+    vectorizer = TfidfVectorizer(stop_words='english')
+    X = vectorizer.fit_transform(text)
+
+    feature_names = vectorizer.get_feature_names_out()
+
+    print("Top Keywords:\n")
+    for i, doc in enumerate(X.toarray()):
+        print(f"Document {i+1}:")
+        top_indices = doc.argsort()[-3:][::-1]
+        for idx in top_indices:
+            print(feature_names[idx])
+        print()
+
+if __name__ == "__main__":
+    main()
+
+OUTPUT
+
+Top Keywords:
+
+Document 1:
+machine
+learning
+powerful
+
+Document 2:
+ai
+learning
+transforming

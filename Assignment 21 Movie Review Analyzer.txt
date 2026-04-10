@@ -1,0 +1,44 @@
+Assignment 21 Movie Review Analyzer
+
+PROGRAM
+
+from textblob import TextBlob
+
+def analyze_review(review):
+    analysis = TextBlob(review)
+    polarity = analysis.sentiment.polarity
+
+    if polarity > 0:
+        return "Positive"
+    elif polarity < 0:
+        return "Negative"
+    else:
+        return "Neutral"
+
+def main():
+    reviews = [
+        "The movie was amazing and शानदार!",
+        "I hated the film, it was boring.",
+        "It was okay, not great not bad.",
+        "Absolutely fantastic experience!",
+        "Worst movie ever."
+    ]
+
+    for r in reviews:
+        print("Review:", r)
+        print("Sentiment:", analyze_review(r))
+        print()
+
+if __name__ == "__main__":
+    main()
+
+OUTPUT
+
+Review: The movie was amazing and शानदार!
+Sentiment: Positive
+
+Review: I hated the film, it was boring.
+Sentiment: Negative
+
+Review: It was okay, not great not bad.
+Sentiment: Neutral

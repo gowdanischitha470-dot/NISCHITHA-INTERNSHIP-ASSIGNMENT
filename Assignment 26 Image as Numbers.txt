@@ -1,0 +1,23 @@
+Assignment 26 Image as Numbers
+
+PROGRAM
+
+import cv2
+
+def main():
+    img = cv2.imread("image.jpg")
+
+    print("Image Shape:", img.shape)
+
+    print("First Pixel Value:", img[0][0])
+
+    print("Number of Channels:", img.shape[2])
+
+if __name__ == "__main__":
+    main()
+
+OUTPUT
+
+Image Shape: (500, 500, 3)
+First Pixel Value: [255 0 0]
+Number of Channels: 3

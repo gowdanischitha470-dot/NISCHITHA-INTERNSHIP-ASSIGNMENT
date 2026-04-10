@@ -1,0 +1,26 @@
+Assignment 24 Prompt Engineer (Weak vs Strong Prompts)
+
+ 1. Resume Generator
+
+Weak Prompt:
+  “Write a resume”
+
+Strong Prompt:
+  “Write a professional resume for a Computer Science student with skills in Python, Machine Learning, and projects like house price prediction. Keep it concise and ATS-friendly.”
+
+ 2. Business Idea
+
+Weak Prompt:
+  “Give business ideas”
+
+Strong Prompt:
+  “Suggest 3 low-budget business ideas for college students in India related to event management and social media, including expected cost and profit.”
+
+ 3. Study Plan
+
+Weak Prompt:
+  “Make a study plan”
+
+Strong Prompt:
+  “Create a 2-week study plan for learning Python and basic Machine Learning for a beginner, with daily tasks and practice exercises.”
+
